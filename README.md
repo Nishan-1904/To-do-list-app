@@ -13,9 +13,9 @@ A modern, interactive todo list application built with React, featuring task fil
 - ✅ Local storage persistence
 - ✅ Responsive design
 
-## Getting Started
+## Live link
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+You can see the live link of this website deployed on vercel through the following link: https://to-do-list-app-xi-rosy.vercel.app/
 
 ### Prerequisites
 
